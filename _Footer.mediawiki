@@ -1,0 +1,9 @@
+<br>
+---
+{| style="width: 100%; border-spacing: 0; padding: 10px; font-size: 90%; color: #54595d; text-align: center;"
+|-
+| [[Home|🏠 မူလစာမျက်နှာ]] &nbsp;•&nbsp; [[Python လမ်းညွှန်|💻 Programming]] &nbsp;•&nbsp; [[Docker အသုံးပြုနည်း|☁️ DevOps]] &nbsp;•&nbsp; [[VS Code Tips|🛠️ Tech Tools]]
+|-
+| style="padding-top: 8px; font-size: 85%; color: #72777d;" | 
+'''DuWiki''' — နည်းပညာမျှဝေရာ ပလက်ဖောင်း။ အချက်အလက်များကို လွတ်လပ်စွာ ကူးယူအသုံးပြုနိုင်ပါသည်။
+|}
